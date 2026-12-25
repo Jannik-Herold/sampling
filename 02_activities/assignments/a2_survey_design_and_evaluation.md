@@ -40,30 +40,36 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `1`
 
-Describe the purpose of your survey:
+Describe the purpose of your survey: 
 ```
-write your answer here...
+Comparing satisfaction and satisfaction affecting factors between the entry/lower-level positions and the higher up positions to see if there are factors which heavily influence turnover rate between those two groups and that can be adressed to solve our problem in the lower-level position turnover-rates
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target population one cluster would be "people within their first 6 months after starting to work there and junior level positions to correctly adress the hierarchy would need to be known" compared to a second cluster "everyone which is not included in cluster 1 except for executive positions" The survey will be anonymized"
+
+Depending on the size of the company the sampling frame would be the entire company
+
+The sampling units in this case would be the two defined cluster
+
+The observational units would be the individuals in the respective cluster
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. Do you face financial struggles related to your paycheck at the end of the month 1. Yes 2. No
+2. Are you satisfied with the insurance conntected to your contract 1. Yes 2. No
+3. Would you consider implementation of a subsidized lunch as a improvement of the work environment 1. Yes 2. No
+4. Are you frequently participating in the provided recreational activites within the company ? 1. Yes 2. No
+5. Do you think that knowledge transfer between the departments is happening efficiently ? 1. Yes 2. No
+6. Do you feel like you generating the output you want with the provided usage tokens for AI? 1. Yes 2. No
+7. Do you have kids 1. Yes 2. No
+8. Would you participate in smaller work events which are only hosted department internally without executives being present? 1. Yes 2. No
+9. Do you think the on-boarding for new hires is efficiently designed ? 1. Yes 2. No
+10. 
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +77,19 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: Simple random sampling of phone number groups within each stratum
+2. Sample size: 19 857 respondents and 3708 rejected ones leaves us with 16 149
+3. Target population: 15+ in age in the ten provinces, subgrouped over different intervals in age, excluding residents of Yukon, North west territories and Nunavut
+4. Sampling frame: List of telephone numbers landline and cellular combining them with the adress register
+5. Survey modes: Online questionnare or a computer assisted telephone interview in English or French
+6. Timeline: Data collected from 4. September to 28. December in 2018, there was a pilot before from 19 February to 30 March 2018
+7. Response rate: 19 857 of 47 436 hoseholds so 41.9%
+8. Weights: Initial household, three stage non response adjustment and a person weight
+9. Processing: Write in answers were coded to standard classifications.
+10. Impuation: Donor imputation (search for respondent who matches in most characteristic and copies that donors answer) and mean imputation when no suitable donor can be found, so filled with average of a pool of donors
+11. Sources of error: Sampling error (not full census), was estimated with a bootstrap, Non-sampling error: Households without telephone not covered and non-response in general because a lot did not respond
+12. Limitations and known biases: Young men were underrepresented, high-income earners were overrepresented. Results were weighted although it never fully covers the reality. Online option was new so hard to compare to older data. Data is self reported so there can be error. The territories were ignored so they are not represented
+13. Link to documentation and any additional sources used: https://www150.statcan.gc.ca/n1/pub/45-25-0001/cat5/c33_2018.zip, mainly used the guide as thats the easiest resource provided.
 ```
 
 ## Rubric
